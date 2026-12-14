@@ -1,5 +1,82 @@
 [
   {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "Yangjun Ahn School of AI Convergence, Sungshin Women’s University\nOffice: Room A-814, Sujeong Hall, Sungshin Women’s University 2, Bomun-ro 34da-gil, Seongbuk-gu, Seoul 02844, South Korea (서울특별시 성북구 보문로 34다길 2 수정관 A-814호)\nPhone: +82-2-920-7698 Email: yangjunahn@sungshin.ac.kr"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Yangjun Ahn (안양준)",
+    "section": "",
+    "text": "I lead the Marine Hydrodynamics AI Lab (MHAIL) at Sungshin Women’s University, Seoul. The lab applies machine learning to ship hydrodynamics and to data recorded on ships and in model tests.\nResearch interests: machine learning for ship hydrodynamics and navigation data, extreme statistics of sloshing loads, and AI education.\nEmail: yangjunahn@sungshin.ac.kr · Google Scholar · GitHub"
+  },
+  {
+    "objectID": "index.html#positions",
+    "href": "index.html#positions",
+    "title": "Yangjun Ahn (안양준)",
+    "section": "Positions",
+    "text": "Positions\n\n2022 – present: Assistant Professor, School of AI Convergence, Sungshin Women’s University\n2020 – 2022: Assistant Research Professor, Engineering Research Institute, Seoul National University\n2019 – 2020: Postdoctoral Fellow, Education and Research Center for Creative Offshore Plant Engineers (BK21), Seoul National University\n2013 – 2017: Researcher, Central Research Institute, Daewoo Shipbuilding and Marine Engineering"
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Yangjun Ahn (안양준)",
+    "section": "Education",
+    "text": "Education\n\nPh.D., naval architecture and ocean engineering, Seoul National University, 2019\nM.S., industrial engineering and naval architecture, Seoul National University, 2013\nB.S., naval architecture and ocean engineering, Seoul National University, 2011"
+  },
+  {
+    "objectID": "index.html#awards",
+    "href": "index.html#awards",
+    "title": "Yangjun Ahn (안양준)",
+    "section": "Awards",
+    "text": "Awards\n\n2021 Songam Award, the Society of Naval Architects of Korea (SNAK)\n2019 Outstanding Student Scholarship, International Ocean and Polar Engineering Conference (ISOPE)\n2013 Best Master’s Thesis Award, Nippon Kaiji Kyokai (ClassNK)"
+  },
+  {
+    "objectID": "index.html#memberships",
+    "href": "index.html#memberships",
+    "title": "Yangjun Ahn (안양준)",
+    "section": "Memberships",
+    "text": "Memberships\nIEEE; the Society of Naval Architects of Korea (SNAK)"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research",
+    "section": "",
+    "text": "The lab studies ship hydrodynamics with data from model tests, numerical simulations, and ships in service. The topics below list the published papers and the public code of each topic. The full list of papers is on the Publications page."
+  },
+  {
+    "objectID": "research.html#sloshing-loads-in-lng-cargo-tanks",
+    "href": "research.html#sloshing-loads-in-lng-cargo-tanks",
+    "title": "Research",
+    "section": "Sloshing loads in LNG cargo tanks",
+    "text": "Sloshing loads in LNG cargo tanks\nSloshing model tests of LNG cargo tanks produce long records of impact pressures. This work built a database of model-scale sloshing tests, examined the effect of the gas–liquid density ratio and the phase transition on impact pressures, and fitted extreme-value distributions to the peak pressures. Neural networks trained on the database predicted the sloshing loads of new test conditions. A long-term approach combined the short-term results with the wave environment of the ship’s route. The work was carried out at Seoul National University.\n\nAhn, Kim, Kim, Marine Structures 66 (2019) doi:10.1016/j.marstruc.2019.03.005\nAhn, Kim, Marine Structures 80 (2021) doi:10.1016/j.marstruc.2021.103074\nAhn et al., Marine Structures 89 (2023), Parts I and II doi:10.1016/j.marstruc.2023.103381, doi:10.1016/j.marstruc.2023.103398"
+  },
+  {
+    "objectID": "research.html#prediction-of-ship-motions-in-waves",
+    "href": "research.html#prediction-of-ship-motions-in-waves",
+    "title": "Research",
+    "section": "Prediction of ship motions in waves",
+    "text": "Prediction of ship motions in waves\nThis work compares statistical models and recurrent neural networks for predicting the six-degree-of-freedom motions of a ship in waves from past motion records and wave-field data. The work was supported by the Lloyd’s Register Foundation through the project “Machine Learning for Seakeeping Control in Waves”, led by Seoul National University.\n\nLee, Ahn, Journal of Marine Science and Engineering 13(9) (2025) 1792 doi:10.3390/jmse13091792\nSeo, Ahn, OMAE2026-183625 (2026) doi:10.1115/OMAE2026-183625\nCode: github.com/yangjunahn/lrf-sswu"
+  },
+  {
+    "objectID": "research.html#ship-maneuvering-simulation",
+    "href": "research.html#ship-maneuvering-simulation",
+    "title": "Research",
+    "section": "Ship maneuvering simulation",
+    "text": "Ship maneuvering simulation\nThis work simulates the maneuvers of a population of hulls with a maneuvering (MMG) model and studies the identification of a hull and the forecasting of its maneuvers from time series. The work is carried out with the Korea Research Institute of Ships and Ocean Engineering (KRISO).\n\nCode for the simulated hull population: github.com/yangjunahn/mmg-hull-population"
+  },
+  {
+    "objectID": "research.html#operational-records-of-ships",
+    "href": "research.html#operational-records-of-ships",
+    "title": "Research",
+    "section": "Operational records of ships",
+    "text": "Operational records of ships\nThis work screens the one-minute operational records of container ships for faulty values and estimates the fuel flow from the screened records. The work is carried out with the Korean Register. The screening rules, their thresholds, and the code that applies them are public.\n\nRules and code: github.com/yangjunahn/ship-record-screening-rules"
+  },
+  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -42,13 +119,6 @@
     "text": "Patents (registered in Korea) (5)\n\nAhn, Y., You, Y., Jung, J., Apparatus for measuring sloshing weight of pump tower using strain gauge, KR 10-1884759 B1, granted 2018-08-02 (filed 2016-06-21) Google Patents\nAhn, Y., Apparatus for measuring sloshing weight of pump tower, KR 10-1788762 B1, granted 2017-11-15 (filed 2016-06-21) Google Patents\nAhn, Y., Drill bit for drillship, KR 10-1699328 B1, granted 2017-01-24 (filed 2015-09-08) Google Patents\nAhn, Y., You, Y., Jung, S., Jung, J., Drill bit for drillship, KR 10-1695894 B1, granted 2017-01-12 (filed 2015-09-08) Google Patents\nYou, Y., Ahn, Y., Emergency restore feature semi-rig, KR 10-1486209 B1, granted 2015-01-26 (filed 2013-10-21) Google Patents"
   },
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "Yangjun Ahn School of AI Convergence, Sungshin Women’s University\nOffice: Room A-814, Sujeong Hall, Sungshin Women’s University 2, Bomun-ro 34da-gil, Seongbuk-gu, Seoul 02844, South Korea (서울특별시 성북구 보문로 34다길 2 수정관 A-814호)\nPhone: +82-2-920-7698 Email: yangjunahn@sungshin.ac.kr"
-  },
-  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching",
@@ -89,75 +159,5 @@
     "title": "Teaching",
     "section": "2022",
     "text": "2022\nFall\n\nC++ programming (LZ000100-013). Final exam and answers\nData structures and applications (LZ000500-001, 002)\n\nSpring\n\nAdvanced C++ programming (LZ001400-006, 007)\nData structures (LZ000500-004)"
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research",
-    "section": "",
-    "text": "The lab studies ship hydrodynamics with data from model tests, numerical simulations, and ships in service. The topics below list the published papers and the public code of each topic. The full list of papers is on the Publications page."
-  },
-  {
-    "objectID": "research.html#sloshing-loads-in-lng-cargo-tanks",
-    "href": "research.html#sloshing-loads-in-lng-cargo-tanks",
-    "title": "Research",
-    "section": "Sloshing loads in LNG cargo tanks",
-    "text": "Sloshing loads in LNG cargo tanks\nSloshing model tests of LNG cargo tanks produce long records of impact pressures. This work built a database of model-scale sloshing tests, examined the effect of the gas–liquid density ratio and the phase transition on impact pressures, and fitted extreme-value distributions to the peak pressures. Neural networks trained on the database predicted the sloshing loads of new test conditions. A long-term approach combined the short-term results with the wave environment of the ship’s route. The work was carried out at Seoul National University.\n\nAhn, Kim, Kim, Marine Structures 66 (2019) doi:10.1016/j.marstruc.2019.03.005\nAhn, Kim, Marine Structures 80 (2021) doi:10.1016/j.marstruc.2021.103074\nAhn et al., Marine Structures 89 (2023), Parts I and II doi:10.1016/j.marstruc.2023.103381, doi:10.1016/j.marstruc.2023.103398"
-  },
-  {
-    "objectID": "research.html#prediction-of-ship-motions-in-waves",
-    "href": "research.html#prediction-of-ship-motions-in-waves",
-    "title": "Research",
-    "section": "Prediction of ship motions in waves",
-    "text": "Prediction of ship motions in waves\nThis work compares statistical models and recurrent neural networks for predicting the six-degree-of-freedom motions of a ship in waves from past motion records and wave-field data. The work was supported by the Lloyd’s Register Foundation through the project “Machine Learning for Seakeeping Control in Waves”, led by Seoul National University.\n\nLee, Ahn, Journal of Marine Science and Engineering 13(9) (2025) 1792 doi:10.3390/jmse13091792\nSeo, Ahn, OMAE2026-183625 (2026) doi:10.1115/OMAE2026-183625\nCode: github.com/yangjunahn/lrf-sswu"
-  },
-  {
-    "objectID": "research.html#ship-maneuvering-simulation",
-    "href": "research.html#ship-maneuvering-simulation",
-    "title": "Research",
-    "section": "Ship maneuvering simulation",
-    "text": "Ship maneuvering simulation\nThis work simulates the maneuvers of a population of hulls with a maneuvering (MMG) model and studies the identification of a hull and the forecasting of its maneuvers from time series. The work is carried out with the Korea Research Institute of Ships and Ocean Engineering (KRISO).\n\nCode for the simulated hull population: github.com/yangjunahn/mmg-hull-population"
-  },
-  {
-    "objectID": "research.html#operational-records-of-ships",
-    "href": "research.html#operational-records-of-ships",
-    "title": "Research",
-    "section": "Operational records of ships",
-    "text": "Operational records of ships\nThis work screens the one-minute operational records of container ships for faulty values and estimates the fuel flow from the screened records. The work is carried out with the Korean Register. The screening rules, their thresholds, and the code that applies them are public.\n\nRules and code: github.com/yangjunahn/ship-record-screening-rules"
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Yangjun Ahn (안양준)",
-    "section": "",
-    "text": "I lead the Marine Hydrodynamics AI Lab (MHAIL) at Sungshin Women’s University, Seoul. The lab applies machine learning to ship hydrodynamics and to data recorded on ships and in model tests.\nResearch interests: machine learning for ship hydrodynamics and navigation data, extreme statistics of sloshing loads, and AI education.\nEmail: yangjunahn@sungshin.ac.kr · Google Scholar · GitHub"
-  },
-  {
-    "objectID": "index.html#positions",
-    "href": "index.html#positions",
-    "title": "Yangjun Ahn (안양준)",
-    "section": "Positions",
-    "text": "Positions\n\n2022 – present: Assistant Professor, School of AI Convergence, Sungshin Women’s University\n2020 – 2022: Assistant Research Professor, Engineering Research Institute, Seoul National University\n2019 – 2020: Postdoctoral Fellow, Education and Research Center for Creative Offshore Plant Engineers (BK21), Seoul National University\n2013 – 2017: Researcher, Central Research Institute, Daewoo Shipbuilding and Marine Engineering"
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Yangjun Ahn (안양준)",
-    "section": "Education",
-    "text": "Education\n\nPh.D., naval architecture and ocean engineering, Seoul National University, 2019\nM.S., industrial engineering and naval architecture, Seoul National University, 2013\nB.S., naval architecture and ocean engineering, Seoul National University, 2011"
-  },
-  {
-    "objectID": "index.html#awards",
-    "href": "index.html#awards",
-    "title": "Yangjun Ahn (안양준)",
-    "section": "Awards",
-    "text": "Awards\n\n2021 Songam Award, the Society of Naval Architects of Korea (SNAK)\n2019 Outstanding Student Scholarship, International Ocean and Polar Engineering Conference (ISOPE)\n2013 Best Master’s Thesis Award, Nippon Kaiji Kyokai (ClassNK)"
-  },
-  {
-    "objectID": "index.html#memberships",
-    "href": "index.html#memberships",
-    "title": "Yangjun Ahn (안양준)",
-    "section": "Memberships",
-    "text": "Memberships\nIEEE; the Society of Naval Architects of Korea (SNAK)"
   }
 ]
