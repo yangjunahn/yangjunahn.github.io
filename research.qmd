@@ -1,0 +1,33 @@
+---
+title: "Research"
+---
+
+The lab studies ship hydrodynamics with data from model tests, numerical simulations, and ships in service. The topics below list the published papers and the public code of each topic. The full list of papers is on the [Publications](publications.qmd) page.
+
+## Sloshing loads in LNG cargo tanks
+
+Sloshing model tests of LNG cargo tanks produce long records of impact pressures. This work built a database of model-scale sloshing tests, examined the effect of the gas–liquid density ratio and the phase transition on impact pressures, and fitted extreme-value distributions to the peak pressures. Neural networks trained on the database predicted the sloshing loads of new test conditions. A long-term approach combined the short-term results with the wave environment of the ship's route. The work was carried out at Seoul National University.
+
+- Ahn, Kim, Kim, *Marine Structures* 66 (2019) [doi:10.1016/j.marstruc.2019.03.005](https://doi.org/10.1016/j.marstruc.2019.03.005)
+- Ahn, Kim, *Marine Structures* 80 (2021) [doi:10.1016/j.marstruc.2021.103074](https://doi.org/10.1016/j.marstruc.2021.103074)
+- Ahn et al., *Marine Structures* 89 (2023), Parts I and II [doi:10.1016/j.marstruc.2023.103381](https://doi.org/10.1016/j.marstruc.2023.103381), [doi:10.1016/j.marstruc.2023.103398](https://doi.org/10.1016/j.marstruc.2023.103398)
+
+## Prediction of ship motions in waves
+
+This work compares statistical models and recurrent neural networks for predicting the six-degree-of-freedom motions of a ship in waves from past motion records and wave-field data. The work was supported by the Lloyd's Register Foundation through the project "Machine Learning for Seakeeping Control in Waves", led by Seoul National University.
+
+- Lee, Ahn, *Journal of Marine Science and Engineering* 13(9) (2025) 1792 [doi:10.3390/jmse13091792](https://doi.org/10.3390/jmse13091792)
+- Seo, Ahn, OMAE2026-183625 (2026) [doi:10.1115/OMAE2026-183625](https://doi.org/10.1115/OMAE2026-183625)
+- Code: [github.com/yangjunahn/lrf-sswu](https://github.com/yangjunahn/lrf-sswu)
+
+## Ship maneuvering simulation
+
+This work simulates the maneuvers of a population of hulls with a maneuvering (MMG) model and studies the identification of a hull and the forecasting of its maneuvers from time series. The work is carried out with the Korea Research Institute of Ships and Ocean Engineering (KRISO).
+
+- Code for the simulated hull population: [github.com/yangjunahn/mmg-hull-population](https://github.com/yangjunahn/mmg-hull-population)
+
+## Operational records of ships
+
+This work screens the one-minute operational records of container ships for faulty values and estimates the fuel flow from the screened records. The work is carried out with the Korean Register. The screening rules, their thresholds, and the code that applies them are public.
+
+- Rules and code: [github.com/yangjunahn/ship-record-screening-rules](https://github.com/yangjunahn/ship-record-screening-rules)

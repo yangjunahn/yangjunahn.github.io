@@ -1,0 +1,35 @@
+project:
+  type: website
+  output-dir: _site
+  resources:
+    - files/
+
+website:
+  title: "Yangjun Ahn"
+  site-url: "https://yangjunahn.github.io"
+  description: "Marine Hydrodynamics AI Lab, School of AI Convergence, Sungshin Women's University"
+  navbar:
+    left:
+      - href: index.qmd
+        text: About
+      - href: research.qmd
+        text: Research
+      - href: publications.qmd
+        text: Publications
+      - href: teaching.qmd
+        text: Teaching
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: github
+        href: https://github.com/yangjunahn
+        aria-label: GitHub
+  page-footer:
+    left: "Yangjun Ahn · Sungshin Women's University"
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: false
+    lang: en

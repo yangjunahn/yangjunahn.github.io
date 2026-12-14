@@ -1,0 +1,70 @@
+---
+title: "Teaching"
+---
+
+Courses at the School of AI Convergence, Sungshin Women's University. Course numbers are those of the university's course catalogue.
+
+## 2026
+
+**Summer**
+
+- Coding test (special lecture). Lecture slides, in Korean: [1. Graphs](files/teaching/coding-test/1-graph.pdf), [2. Heaps and greedy algorithms](files/teaching/coding-test/2-heap-greedy.pdf), [3. Binary search and backtracking](files/teaching/coding-test/3-binary-search-backtracking.pdf), [4. Dynamic programming](files/teaching/coding-test/4-dynamic-programming.pdf). Practice sites: [Programmers](https://programmers.co.kr/), [LeetCode](https://leetcode.com/), [Samsung SW Expert Academy](https://swexpertacademy.com/main/main.do).
+- PyTorch (special lecture). Lab manual: the department's ML-ops manual.
+
+## 2025
+
+**Fall**
+
+- Reinforcement learning (LH001600-001, 002). Code: [github.com/yangjunahn/ClassRL](https://github.com/yangjunahn/ClassRL)
+- Career and entrepreneurship special lecture (LD048100)
+
+**Summer**
+
+- Coding test (special lecture). The slides are those listed under 2026.
+- PyTorch (special lecture)
+
+**Spring**
+
+- Data structures (LZ000500-003, 004)
+- Autonomous system (LH002300)
+
+## 2024
+
+**Fall**
+
+- Reinforcement learning (LH001600). Additional reading: examples from Stanford CS234.
+- Data science and statistics
+
+**Summer**
+
+- Coding test (special lecture)
+
+**Spring**
+
+- Algorithms (LZ001000-001, 002)
+- Autonomous mobility system (LH002300-001)
+
+## 2023
+
+**Fall**
+
+- Data structures and applications (LH000500-001)
+- Reinforcement learning (LH001600-001, 002)
+
+**Spring**
+
+- Advanced C++ programming (LZ001400-006)
+- Data structures (LZ000500-003)
+- Algorithms
+
+## 2022
+
+**Fall**
+
+- C++ programming (LZ000100-013). [Final exam](files/teaching/2022-fall-cpp/final-exam.pdf) and [answers](files/teaching/2022-fall-cpp/final-exam-answers.pdf)
+- Data structures and applications (LZ000500-001, 002)
+
+**Spring**
+
+- Advanced C++ programming (LZ001400-006, 007)
+- Data structures (LZ000500-004)

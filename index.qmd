@@ -1,0 +1,33 @@
+---
+title: "Yangjun Ahn (안양준)"
+subtitle: "Assistant Professor, School of AI Convergence, Sungshin Women's University"
+---
+
+I lead the Marine Hydrodynamics AI Lab (MHAIL) at Sungshin Women's University, Seoul. The lab applies machine learning to ship hydrodynamics and to data recorded on ships and in model tests.
+
+**Research interests:** machine learning for ship hydrodynamics and navigation data, extreme statistics of sloshing loads, and AI education.
+
+Email: yangjunahn@sungshin.ac.kr · [Google Scholar](https://scholar.google.com/citations?user=3ODL-JIAAAAJ&hl=en) · [GitHub](https://github.com/yangjunahn)
+
+## Positions
+
+- 2022 – present: Assistant Professor, School of AI Convergence, Sungshin Women's University
+- 2020 – 2022: Assistant Research Professor, Engineering Research Institute, Seoul National University
+- 2019 – 2020: Postdoctoral Fellow, Education and Research Center for Creative Offshore Plant Engineers (BK21), Seoul National University
+- 2013 – 2017: Researcher, Central Research Institute, Daewoo Shipbuilding and Marine Engineering
+
+## Education
+
+- Ph.D., naval architecture and ocean engineering, Seoul National University, 2019
+- M.S., industrial engineering and naval architecture, Seoul National University, 2013
+- B.S., naval architecture and ocean engineering, Seoul National University, 2011
+
+## Awards
+
+- 2021 Songam Award, the Society of Naval Architects of Korea (SNAK)
+- 2019 Outstanding Student Scholarship, International Ocean and Polar Engineering Conference (ISOPE)
+- 2013 Best Master's Thesis Award, Nippon Kaiji Kyokai (ClassNK)
+
+## Memberships
+
+IEEE; the Society of Naval Architects of Korea (SNAK)
