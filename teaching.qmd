@@ -9,7 +9,7 @@ Courses at the School of AI Convergence, Sungshin Women's University. Course num
 
 **Spring**
 
-- Data structures (LH003800). Sessions: 1. Introduction; 2. Recursion; 3. Asymptotic notation; 4. Measuring running time; 5. Stacks; 6. Queues and deques; 7. Lists: arrays and linked lists; 8. Circular and doubly linked lists. Code: [github.com/yangjunahn/Class-DataStructure](https://github.com/yangjunahn/Class-DataStructure)
+- Data structures (LH003800). Sessions: 1. Introduction; 2. Recursion; 3. Asymptotic notation; 4. Measuring running time; 5. Stacks; 6. Queues and deques; 7. Lists: arrays and linked lists; 8. Circular and doubly linked lists; 9. Priority queues and heaps; 10. Heap operations and heap sort. Code: [github.com/yangjunahn/Class-DataStructure](https://github.com/yangjunahn/Class-DataStructure)
 <!-- ds2027:end -->
 
 ## 2026
