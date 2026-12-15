@@ -4,6 +4,14 @@ title: "Teaching"
 
 Courses at the School of AI Convergence, Sungshin Women's University. Course numbers are those of the university's course catalogue.
 
+<!-- ds2027:start -->
+## 2027
+
+**Spring**
+
+- Data structures (LH003800). Lecture slides, in Korean: [1. Introduction](https://github.com/yangjunahn/Class-DataStructure/blob/main/lectures/DS2027-01-Intro.pdf), [2. Recursion](https://github.com/yangjunahn/Class-DataStructure/blob/main/lectures/DS2027-02-Recursion.pdf), [3. Asymptotic notation](https://github.com/yangjunahn/Class-DataStructure/blob/main/lectures/DS2027-03-Asymptotic.pdf), [4. Measuring running time](https://github.com/yangjunahn/Class-DataStructure/blob/main/lectures/DS2027-04-Measurement.pdf), [5. Stacks](https://github.com/yangjunahn/Class-DataStructure/blob/main/lectures/DS2027-05-Stack.pdf), [6. Queues and deques](https://github.com/yangjunahn/Class-DataStructure/blob/main/lectures/DS2027-06-Queue.pdf). Code: [github.com/yangjunahn/Class-DataStructure](https://github.com/yangjunahn/Class-DataStructure)
+<!-- ds2027:end -->
+
 ## 2026
 
 **Summer**
