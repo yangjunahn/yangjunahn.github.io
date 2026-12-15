@@ -129,33 +129,40 @@
     "objectID": "teaching.html#section",
     "href": "teaching.html#section",
     "title": "Teaching",
-    "section": "2026",
-    "text": "2026\nSummer\n\nCoding test (special lecture). Lecture slides, in Korean: 1. Graphs, 2. Heaps and greedy algorithms, 3. Binary search and backtracking, 4. Dynamic programming. Practice sites: Programmers, LeetCode, Samsung SW Expert Academy.\nPyTorch (special lecture). Lab manual: the department’s ML-ops manual."
+    "section": "2027",
+    "text": "2027\nSpring\n\nData structures (LH003800). Lecture slides, in Korean: 1. Introduction, 2. Recursion, 3. Asymptotic notation, 4. Measuring running time, 5. Stacks, 6. Queues and deques. Code: github.com/yangjunahn/Class-DataStructure"
   },
   {
     "objectID": "teaching.html#section-1",
     "href": "teaching.html#section-1",
     "title": "Teaching",
-    "section": "2025",
-    "text": "2025\nFall\n\nReinforcement learning (LH001600-001, 002). Code: github.com/yangjunahn/ClassRL\nCareer and entrepreneurship special lecture (LD048100)\n\nSummer\n\nCoding test (special lecture). The slides are those listed under 2026.\nPyTorch (special lecture)\n\nSpring\n\nData structures (LZ000500-003, 004)\nAutonomous system (LH002300)"
+    "section": "2026",
+    "text": "2026\nSummer\n\nCoding test (special lecture). Lecture slides, in Korean: 1. Graphs, 2. Heaps and greedy algorithms, 3. Binary search and backtracking, 4. Dynamic programming. Practice sites: Programmers, LeetCode, Samsung SW Expert Academy.\nPyTorch (special lecture). Lab manual: the department’s ML-ops manual."
   },
   {
     "objectID": "teaching.html#section-2",
     "href": "teaching.html#section-2",
     "title": "Teaching",
-    "section": "2024",
-    "text": "2024\nFall\n\nReinforcement learning (LH001600). Additional reading: examples from Stanford CS234.\nData science and statistics\n\nSummer\n\nCoding test (special lecture)\n\nSpring\n\nAlgorithms (LZ001000-001, 002)\nAutonomous mobility system (LH002300-001)"
+    "section": "2025",
+    "text": "2025\nFall\n\nReinforcement learning (LH001600-001, 002). Code: github.com/yangjunahn/ClassRL\nCareer and entrepreneurship special lecture (LD048100)\n\nSummer\n\nCoding test (special lecture). The slides are those listed under 2026.\nPyTorch (special lecture)\n\nSpring\n\nData structures (LZ000500-003, 004)\nAutonomous system (LH002300)"
   },
   {
     "objectID": "teaching.html#section-3",
     "href": "teaching.html#section-3",
     "title": "Teaching",
-    "section": "2023",
-    "text": "2023\nFall\n\nData structures and applications (LH000500-001)\nReinforcement learning (LH001600-001, 002)\n\nSpring\n\nAdvanced C++ programming (LZ001400-006)\nData structures (LZ000500-003)\nAlgorithms"
+    "section": "2024",
+    "text": "2024\nFall\n\nReinforcement learning (LH001600). Additional reading: examples from Stanford CS234.\nData science and statistics\n\nSummer\n\nCoding test (special lecture)\n\nSpring\n\nAlgorithms (LZ001000-001, 002)\nAutonomous mobility system (LH002300-001)"
   },
   {
     "objectID": "teaching.html#section-4",
     "href": "teaching.html#section-4",
+    "title": "Teaching",
+    "section": "2023",
+    "text": "2023\nFall\n\nData structures and applications (LH000500-001)\nReinforcement learning (LH001600-001, 002)\n\nSpring\n\nAdvanced C++ programming (LZ001400-006)\nData structures (LZ000500-003)\nAlgorithms"
+  },
+  {
+    "objectID": "teaching.html#section-5",
+    "href": "teaching.html#section-5",
     "title": "Teaching",
     "section": "2022",
     "text": "2022\nFall\n\nC++ programming (LZ000100-013). Final exam and answers\nData structures and applications (LZ000500-001, 002)\n\nSpring\n\nAdvanced C++ programming (LZ001400-006, 007)\nData structures (LZ000500-004)"
