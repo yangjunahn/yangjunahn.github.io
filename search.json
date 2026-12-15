@@ -11,7 +11,7 @@
     "href": "teaching.html#section",
     "title": "Teaching",
     "section": "2027",
-    "text": "2027\nSpring\n\nData structures (LH003800). Sessions: 1. Introduction; 2. Recursion; 3. Asymptotic notation; 4. Measuring running time; 5. Stacks; 6. Queues and deques; 7. Lists: arrays and linked lists; 8. Circular and doubly linked lists. Code: github.com/yangjunahn/Class-DataStructure"
+    "text": "2027\nSpring\n\nData structures (LH003800). Sessions: 1. Introduction; 2. Recursion; 3. Asymptotic notation; 4. Measuring running time; 5. Stacks; 6. Queues and deques; 7. Lists: arrays and linked lists; 8. Circular and doubly linked lists; 9. Priority queues and heaps; 10. Heap operations and heap sort; 11. Indexes and binary search trees; 12. Binary search tree deletion and traversal; 13. AVL trees; 14. AVL deletion and red-black trees. Code: github.com/yangjunahn/Class-DataStructure"
   },
   {
     "objectID": "teaching.html#section-1",
