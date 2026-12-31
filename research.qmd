@@ -31,4 +31,4 @@ This work simulates the maneuvers of a population of hulls with a maneuvering (M
 This work screens the one-minute operational records of container ships for faulty values and estimates the fuel flow from the screened records. The work is carried out with the Korean Register. The screening rules, their thresholds, and the code that applies them are public.
 
 - Rules and code: [github.com/yangjunahn/ship-record-screening-rules](https://github.com/yangjunahn/ship-record-screening-rules)
-- Precision of the trim effect estimated from the records of twelve sister container ships: [Journal of Marine Science and Engineering 15, 32 (2027)](https://doi.org/10.3390/jmse0004782160)
+- Precision of the trim effect estimated from the records of twelve sister container ships: [Journal of Marine Science and Engineering 15, 32 (2026)](https://doi.org/10.3390/jmse0004782160)
